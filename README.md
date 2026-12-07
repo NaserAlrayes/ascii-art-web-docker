@@ -31,7 +31,7 @@ go run .
 
 ```dockerfile
 FROM golang:1.26-alpine
-LABEL project="ascii-art-web-docker" authors="nalrayes, kalbuain"
+LABEL project="ascii-art-web-docker" authors="nalrayes"
 WORKDIR /app
 COPY . .
 RUN go build -o server .
